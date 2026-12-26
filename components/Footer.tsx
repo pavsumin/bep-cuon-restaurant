@@ -80,6 +80,14 @@ export default function Footer() {
 			{/* Bottom line */}
 			<div className='text-center text-white/40 py-6 border-t border-white/10 text-sm'>
 				© {new Date().getFullYear()} Bếp Cuốn. All rights reserved.
+				<p className='mt-2 text-xs'>
+					<a
+						href='https://pavelsumin.com'
+						className='inline-block text-white/60 hover:text-[#d4af37] focus-visible:text-[#d4af37] underline underline-offset-4 transition-colors'
+					>
+						Built by Pavel Sumin
+					</a>
+				</p>
 			</div>
 		</footer>
 	)
