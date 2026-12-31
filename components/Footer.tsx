@@ -79,7 +79,7 @@ export default function Footer() {
 
 			{/* Bottom line */}
 			<div className='text-center text-white/40 py-6 border-t border-white/10 text-sm'>
-				© {new Date().getFullYear()} Bếp Cuốn. All rights reserved.
+				© 2027 Bếp Cuốn. All rights reserved.
 				<p className='mt-2 text-xs'>
 					<a
 						href='https://pavelsumin.com'
